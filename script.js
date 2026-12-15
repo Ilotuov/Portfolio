@@ -1,27 +1,13 @@
 "use strict";
-
 const yearElement = document.querySelector("#year");
-
-if (yearElement) {
-    yearElement.textContent = new Date().getFullYear().toString();
+if (yearElement) yearElement.textContent = String(new Date().getFullYear());
+// Preserve the current section when switching language.
+const languageLink = document.querySelector(".language");
+if (languageLink) {
+  const base = languageLink.getAttribute("href");
+  const updateLanguageLink = () => {
+    languageLink.setAttribute("href", base + location.hash);
+  };
+  updateLanguageLink();
+  window.addEventListener("hashchange", updateLanguageLink);
 }
-
-const revealElements = document.querySelectorAll(".reveal");
-
-const revealObserver = new IntersectionObserver(
-    (entries) => {
-        entries.forEach((entry) => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add("visible");
-                revealObserver.unobserve(entry.target);
-            }
-        });
-    },
-    {
-        threshold: 0.12
-    }
-);
-
-revealElements.forEach((element) => {
-    revealObserver.observe(element);
-});
