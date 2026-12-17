@@ -106,12 +106,11 @@ The project also serves as a practical learning opportunity in AI-assisted devel
 - [x] Implement Finnish and English versions
 - [x] Conduct an initial local review
 - [x] Refine the layout based on feedback
-- [ ] Review and refine project descriptions
-- [ ] Review source code and maintainability
-- [ ] Complete responsive testing
-- [ ] Evaluate accessibility
-- [ ] Improve search engine metadata
-- [ ] Publish Portfolio 2.0
+- [x] Review and refine project descriptions
+- [x] Review source code and maintainability
+- [x] Complete responsive testing
+- [x] Evaluate accessibility
+- [x] Publish Portfolio 2.0
 
 ## Author
 
